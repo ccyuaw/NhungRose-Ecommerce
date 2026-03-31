@@ -1,0 +1,8 @@
+# Bỏ qua thư viện nặng
+node_modules/
+
+# Bỏ qua file chứa mật khẩu, cấu hình nhạy cảm
+.env
+
+# Bỏ qua thư mục chứa ảnh do khách hàng upload (để code đẩy lên được nhẹ nhàng)
+uploads/

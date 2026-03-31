@@ -1,0 +1,11 @@
+# Bỏ qua thư viện nặng
+node_modules/
+
+# Bỏ qua thư mục build sản phẩm
+dist/
+build/
+
+# Bỏ qua file môi trường
+.env
+.env.local
+.env.*
